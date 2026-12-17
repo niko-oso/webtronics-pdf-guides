@@ -389,3 +389,9 @@ b, strong { font-weight: 700; }
 .text, .sig p, .lead, .intro__text, .anat__txt, .rowi__v { text-wrap: pretty; }
 .map__sub, .chk__grp li span, .it__title, .stage__sub, .sit__title, .cta__title, .item__title { text-wrap: balance; }
 .anat__col { align-items: center; }
+
+/* плашки оценки: нейтральное стекло, цвет только у иконки и подписи */
+.sig, .sig--ok, .sig--flag { background: linear-gradient(160deg, rgba(255, 255, 255, .055), rgba(255, 255, 255, .02)); border: 1px solid rgba(170, 140, 255, .22); border-left-width: 1px; border-radius: 12px; }
+.sig__cap i { flex: 0 0 20px; width: 20px; height: 20px; }
+.sig--ok .sig__cap i { background: rgba(79, 224, 160, .16); box-shadow: 0 0 10px rgba(79, 224, 160, .35); }
+.sig--flag .sig__cap i { background: rgba(255, 110, 140, .16); box-shadow: 0 0 10px rgba(255, 110, 140, .35); }
