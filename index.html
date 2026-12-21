@@ -5,20 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PDF-гайды Webtronics</title>
 <style>
-@font-face { font-family: 'Manrope'; src: url(assets/fonts/Manrope-Regular.ttf); font-weight: 400; }
-@font-face { font-family: 'Manrope'; src: url(assets/fonts/Manrope-Bold.ttf); font-weight: 700; }
-body { margin: 0; min-height: 100vh; font-family: 'Manrope', sans-serif; color: #fff; background: radial-gradient(60% 50% at 80% 10%, rgba(110,40,210,.35), transparent), radial-gradient(50% 50% at 10% 90%, rgba(50,60,200,.3), transparent), #05030f; }
+@font-face { font-family: 'ManropeL'; src: url(assets/fonts/Manrope.ttf) format('truetype'); font-weight: 200 800; }
+body { margin: 0; min-height: 100vh; font-family: 'ManropeL', sans-serif; color: #2b2740; background: radial-gradient(55% 45% at 90% 0%, #f1e8ff, transparent), #f6f3fc; }
 .wrap { max-width: 860px; margin: 0 auto; padding: 56px 24px; }
-.logo { display: flex; align-items: center; gap: 12px; font-size: 22px; font-weight: 700; }
-.logo img { width: 34px; }
-h1 { font-size: 40px; line-height: 1.15; margin: 40px 0 28px; }
+.logo { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 800; color: #110c22; }
+.logo img { width: 30px; }
+h1 { font-size: 40px; line-height: 1.15; font-weight: 800; color: #110c22; margin: 40px 0 28px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
-.card { padding: 26px; border-radius: 20px; background: linear-gradient(160deg, rgba(255,255,255,.075), rgba(255,255,255,.02)); border: 1px solid rgba(160,125,255,.4); }
-.card h2 { font-size: 21px; line-height: 1.3; margin: 8px 0 20px; }
-.tag { font-size: 12px; letter-spacing: 2px; font-weight: 700; color: #b48cff; }
+.card { padding: 26px; border-radius: 20px; background: #fff; border: 1px solid #ece8f4; box-shadow: 0 10px 30px rgba(17,12,34,.06); }
+.card h2 { font-size: 21px; line-height: 1.3; font-weight: 800; color: #110c22; margin: 10px 0 20px; }
+.tag { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; color: #8b2cf5; background: #f3eefc; }
 .btns { display: flex; gap: 10px; flex-wrap: wrap; }
-a.btn { padding: 10px 16px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 14px; color: #fff; border: 1px solid rgba(216,130,255,.5); }
-a.btn--main { background: linear-gradient(135deg, #7052ff, #d882ff); border-color: transparent; }
+a.btn { padding: 10px 16px; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 14px; color: #8b2cf5; border: 1px solid #d9c6fb; }
+a.btn--main { color: #fff; background: linear-gradient(135deg, #8b2cf5, #c92ae8); border-color: transparent; }
 </style>
 </head>
 <body>
@@ -26,9 +25,9 @@ a.btn--main { background: linear-gradient(135deg, #7052ff, #d882ff); border-colo
   <div class="logo"><img src="assets/mark.svg" alt="">WEBTRONICS</div>
   <h1>PDF-гайды</h1>
   <div class="grid">
-    <div class="card"><div class="tag">ГАЙД · 2 СТРАНИЦЫ</div><h2>SEO или&nbsp;Яндекс Директ: что&nbsp;выбрать бизнесу?</h2>
+    <div class="card"><div class="tag">Гайд · 2 страницы</div><h2>SEO или&nbsp;Яндекс Директ: что&nbsp;выбрать бизнесу?</h2>
       <div class="btns"><a class="btn btn--main" href="out/Webtronics_SEO_ili_Direkt.pdf">Открыть PDF</a><a class="btn" href="seo-ili-direkt.html">HTML-версия</a></div></div>
-    <div class="card"><div class="tag">ЧЕК-ЛИСТ · 5 СТРАНИЦ</div><h2>Как выбрать SEO-подрядчика: 9&nbsp;пунктов для&nbsp;собственника</h2>
+    <div class="card"><div class="tag">Чек-лист · 3 страницы</div><h2>Как выбрать SEO-подрядчика: чек-лист для&nbsp;собственника и&nbsp;маркетолога</h2>
       <div class="btns"><a class="btn btn--main" href="out/Webtronics_Kak_vybrat_SEO-podryadchika.pdf">Открыть PDF</a><a class="btn" href="kak-vybrat-seo-podryadchika.html">HTML-версия</a></div></div>
   </div>
 </div>

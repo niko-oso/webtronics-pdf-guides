@@ -7,7 +7,7 @@ $out = Join-Path $root 'out'; $prev = Join-Path $out 'preview'
 New-Item -ItemType Directory -Force $prev | Out-Null
 $docs = @(
   @{ html = 'seo-ili-direkt.html';     pdf = 'Webtronics_SEO_ili_Direkt.pdf';             pages = 2 },
-  @{ html = 'kak-vybrat-seo-podryadchika.html'; pdf = 'Webtronics_Kak_vybrat_SEO-podryadchika.pdf'; pages = 5 }
+  @{ html = 'kak-vybrat-seo-podryadchika.html'; pdf = 'Webtronics_Kak_vybrat_SEO-podryadchika.pdf'; pages = 3 }
 )
 Add-Type -AssemblyName System.Drawing
 foreach ($d in $docs) {
