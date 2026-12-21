@@ -454,3 +454,5 @@ h1 { margin-top: 28px; }
 .tl--v .tl__s { padding-bottom: 8px; }
 .d1 .sits { margin-top: 14px; }
 .d1 .pad { padding-top: 26px; }
+/* подписи строк таблицы — как «Важно:» в заметке */
+.cmp__lbl { font-family: var(--font); font-size: var(--fs); line-height: 1.5; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink); }
